@@ -1,0 +1,48 @@
+
+.product-details ul.slick-dots {
+  display: flex;
+  justify-content: center;
+  column-gap: 10px;
+  max-width: 90%;
+  margin: auto;
+  bottom: 0;
+  left: 50%;
+  display: flex !important;
+}
+.product-details .slick-dots {
+  position: static !important;
+}
+.product-details .slick-dots li {
+  padding: 20px;
+  border-width: thin;
+  border-radius: 3px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Remove spinner controls in Webkit-based browsers (Chrome, Safari, etc.) */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* Remove spinner controls in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+@media(max-width:922px){
+  .product-details{
+    display: flex;
+    flex-direction: column;
+  }
+  .product-details .slick-dots li {
+    padding: 5px;
+  }
+  .product-details ul.slick-dots{
+    max-width: 100% !important;
+  }
+}
